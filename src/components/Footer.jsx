@@ -8,12 +8,12 @@ export default function Footer() {
           <p>Anápolis - GO</p>
         </div>
         <a
-          href="https://instagram.com/andersonjunio_arq"
+          href="https://www.instagram.com/anderson_arquiteto/"
           target="_blank"
           rel="noopener noreferrer"
           className="hover:text-copper transition-colors"
         >
-          @andersonjunio_arq
+          @anderson_arquiteto
         </a>
       </div>
       <div className="border-t border-sand/10 text-center py-4 text-xs text-sand/40">
